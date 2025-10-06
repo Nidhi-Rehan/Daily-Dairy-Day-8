@@ -1,0 +1,77 @@
+Date: 27 June 2025
+📘 Topic: CSS Box Model and Layout Basics
+⏰ Duration: 1 Hour
+
+⸻
+
+✅ What I Learned Today:
+
+📌 CSS Box Model:
+	•	Every HTML element is a rectangular box made up of:
+	•	Content – The actual text or image
+	•	Padding – Space inside the element, around the content
+	•	Border – The border that surrounds the padding
+	•	Margin – Space outside the border
+
+Box Model Formula:
+Total width = content + padding + border + margin
+ CSS Layout Basics:
+	•	Display property:
+	•	block, inline, inline-block, none
+	•	Position property:
+	•	static, relative, absolute, fixed
+	•	Width and height can be controlled using px, %, em, etc.
+
+⸻
+
+💻 What I Practiced:
+	•	Applied padding, margin, and border to various elements to observe changes.
+	•	Used display: inline-block and display: block to see layout differences.
+	•	Positioned elements using position: relative and absolute.
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Box Model</title>
+  <style>
+    .box {
+      width: 200px;
+      padding: 20px;
+      margin: 30px;
+      border: 2px solid blue;
+      background-color: lightgray;
+    }
+
+    .fixed-box {
+      position: fixed;
+      top: 0;
+      right: 0;
+      background-color: orange;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">This is a box using the CSS box model.</div>
+
+  <div class="fixed-box">Fixed Position Box</div>
+
+</body>
+</html>
+New Tags or Concepts I Learned:
+	•	Box model properties: margin, padding, border, width, height
+	•	Layout properties: display, position
+	•	Units: px, %, em
+
+⸻
+
+😌 My Reflection:
+
+Learning the CSS box model was very helpful in understanding how space is managed around elements. It cleared up a lot of confusion I had about element spacing. Positioning elements was slightly tricky, especially absolute vs relative, but with practice, I got more comfortable. I feel more in control of my webpage layout now.
+
+⸻
+
+🎯 Next Day Goal:
+	•	Explore CSS Flexbox for responsive layout
+	•	Create a simple layout with rows and columns using Flexbox
+
