@@ -1,4 +1,4 @@
-Date: 27 June 2025
+Date: 28 June 2025
 📘 Topic: CSS Box Model and Layout Basics
 ⏰ Duration: 1 Hour
 
@@ -74,4 +74,5 @@ Learning the CSS box model was very helpful in understanding how space is manage
 🎯 Next Day Goal:
 	•	Explore CSS Flexbox for responsive layout
 	•	Create a simple layout with rows and columns using Flexbox
+
 
